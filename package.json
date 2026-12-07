@@ -1,0 +1,17 @@
+{
+  "name": "git-oops",
+  "version": "1.0.0",
+  "description": "Undo git mistakes safely. `git oops` figures out what you just did (commit, amend, merge, pull, rebase, reset, checkout, conflicts) and reverses it. Also recovers deleted branches, dropped stashes and lost commits.",
+  "keywords": ["git", "undo", "git-undo", "reflog", "recover", "deleted-branch", "stash", "rebase", "cli", "developer-tools"],
+  "license": "MIT",
+  "author": "Dhruv Bharti",
+  "repository": { "type": "git", "url": "git+https://github.com/dhruvbharti6060/git-oops.git" },
+  "homepage": "https://github.com/dhruvbharti6060/git-oops#readme",
+  "bugs": "https://github.com/dhruvbharti6060/git-oops/issues",
+  "type": "module",
+  "bin": { "git-oops": "./bin/git-oops.js" },
+  "exports": { ".": "./src/plans.js" },
+  "files": ["bin", "src"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test test/git-oops.test.js" }
+}
